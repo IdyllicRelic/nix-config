@@ -20,21 +20,21 @@
   };
 
   programs = {
-    ananicy = {
-      enable = true;
-      package = pkgs.ananicy-cpp;
-      rulesProvider = pkgs.ananicy-rules-cachyos;
-    };
     git.enable = true;
   };
 
   # Services
   services = {
+    ananicy = {
+      enable = true;
+      package = pkgs.ananicy-cpp;
+      rulesProvider = pkgs.ananicy-rules-cachyos;
+    };
     flatpak.enable = true;
     fwupd.enable = false;
-    scx = {
+    scx-loader = {
       enable = true;
-      scheduler = "scx_lavd";
+      config.default_sched = "scx_lavd";
     };
     power-profiles-daemon.enable = true;
     undervolt = {
