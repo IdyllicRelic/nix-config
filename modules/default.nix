@@ -75,6 +75,10 @@
     "flakes"
   ];
 
+  environment.variables = {
+    EDITOR = "hx";
+  };
+
   # Setting Hostname
   networking.hostName = "stratus";
 
