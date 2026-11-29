@@ -10,6 +10,10 @@
     };
     noctalia.url = "github:noctalia-dev/noctalia/cachix";
     luciole.url = "github:noctalia-dev/luciole/cachix";
+    helium-flake = {
+      url = "github:oxcl/nix-flake-helium-browser";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

@@ -1,5 +1,7 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 {
+  imports = [ inputs.helium-flake.nixosModules.default ];
+
   nixpkgs.config.allowUnfree = true;
 
   environment.systemPackages = with pkgs; [
@@ -20,6 +22,7 @@
   };
 
   programs = {
+    helium.enable = true;
     git.enable = true;
   };
 
