@@ -10,13 +10,4 @@
     extraPackages = [ ];
     package = pkgs.swayfx;
   };
-
-  services.greetd = {
-    settings = {
-      initial_session = {
-        command = "${pkgs.swayfx}/bin/sway";
-        user = "seyrn";
-      };
-    };
-  };
 }

@@ -37,7 +37,7 @@
         in
         lib.mkOptionDefault {
           "${modifier}+0" = null;
-          "${modifier}+e" = "exec nautilus";
+          "${modifier}+e" = "exec luciole";
           "${modifier}+q" = "kill";
           "${modifier}+v" = "exec $ipc panel-toggle clipboard";
           "${modifier}+space" = "exec $ipc panel-toggle launcher";
@@ -53,8 +53,7 @@
         outer = 10;
       };
       startup = [
-        { command = "hyprlock"; }
-        { command = "noctalia-shell"; }
+        { command = "noctalia"; }
         { command = "wl-paste --watch cliphist store"; }
       ];
       window = {
@@ -64,7 +63,7 @@
     };
     extraConfig = ''
       set $ipc noctalia msg
-      
+
       blur enable
       blur_passes 2
       blur_radius 3
