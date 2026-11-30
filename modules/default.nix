@@ -43,6 +43,7 @@
       editor = false;
     };
     efi.canTouchEfiVariables = true;
+    timeout = 0;
   };
 
   # Environment/Locale
