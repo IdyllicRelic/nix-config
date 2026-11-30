@@ -19,8 +19,8 @@
   ];
 
   programs = {
-    luciole.enable = true;
-    noctalia.enable = true;
+    # luciole.enable = true;
+    # noctalia.enable = true;
 
     dconf.profiles.user.databases = [
       {
@@ -41,7 +41,6 @@
 
   security.pam.services = {
     greetd.enableGnomeKeyring = true;
-    hyprlock.enableGnomeKeyring = true;
   };
 
   services = {
