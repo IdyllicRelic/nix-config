@@ -9,6 +9,7 @@
       "podman"
     ];
     shell = pkgs.zsh;
+    hashedPasswordFile = "/persist/passwd";
   };
 
   environment.systemPackages = with pkgs; [
